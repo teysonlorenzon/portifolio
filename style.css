@@ -170,6 +170,7 @@ body {
 }
 
 .logo {
+  margin-right: auto;
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
@@ -238,6 +239,35 @@ body {
 
 .nav-link[aria-current="true"]::after {
   width: 100%;
+}
+
+.lang-switch {
+  display: inline-flex;
+  flex-shrink: 0;
+  padding: 3px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface);
+}
+
+.lang-option {
+  min-width: 2.4rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  transition: color var(--transition-fast), background var(--transition-fast);
+}
+
+.lang-option:hover {
+  color: var(--text-primary);
+}
+
+.lang-option[aria-pressed="true"] {
+  background: var(--green);
+  color: #06120a;
 }
 
 .nav-toggle {
@@ -853,6 +883,11 @@ body {
 @media (max-width: 880px) {
   .nav-toggle {
     display: flex;
+    order: 2;
+  }
+
+  .lang-switch {
+    order: 1;
   }
 
   .nav {

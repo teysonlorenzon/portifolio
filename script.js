@@ -1,6 +1,8 @@
 (() => {
   "use strict";
 
+  const { t, lang, onChange } = window.I18n;
+
   const navToggle = document.getElementById("navToggle");
   const nav = document.getElementById("primaryNav");
 
@@ -12,7 +14,7 @@
     nav.classList.remove("is-open");
     navToggle.classList.remove("is-active");
     navToggle.setAttribute("aria-expanded", "false");
-    navToggle.setAttribute("aria-label", "Abrir menu de navegação");
+    navToggle.setAttribute("aria-label", t("nav.open"));
     document.body.classList.remove("nav-open");
   }
 
@@ -24,11 +26,16 @@
     nav.classList.add("is-open");
     navToggle.classList.add("is-active");
     navToggle.setAttribute("aria-expanded", "true");
-    navToggle.setAttribute("aria-label", "Fechar menu de navegação");
+    navToggle.setAttribute("aria-label", t("nav.close"));
     document.body.classList.add("nav-open");
   }
 
   if (navToggle && nav) {
+    navToggle.setAttribute("aria-label", t("nav.open"));
+    onChange(() => {
+      navToggle.setAttribute("aria-label", t(nav.classList.contains("is-open") ? "nav.close" : "nav.open"));
+    });
+
     navToggle.addEventListener("click", () => {
       const isOpen = nav.classList.contains("is-open");
       isOpen ? closeNav() : openNav();
@@ -154,14 +161,14 @@
           document.body.removeChild(textarea);
         }
 
-        copyEmailLabel.textContent = "E-mail copiado!";
-        showToast("E-mail copiado para a área de transferência.");
+        copyEmailLabel.textContent = t("email.copied");
+        showToast(t("email.copiedToast"));
 
         setTimeout(() => {
           copyEmailLabel.textContent = originalLabel;
         }, 2000);
       } catch (error) {
-        showToast("Não foi possível copiar. Tente novamente.");
+        showToast(t("email.copyFailed"));
       }
     });
   }
@@ -183,17 +190,25 @@
   updateHeaderOnScroll();
 
   /**
-   * Formata uma quantidade de meses no padrão do LinkedIn, por exemplo "2 anos e 5 meses".
+   * Formata uma quantidade de meses no padrão do LinkedIn: "2 anos e 5 meses" ou "2 yrs 5 mos".
    * @param {number} totalMonths Total de meses, já contando o mês inicial e o atual.
-   * @returns {string} Duração por extenso em português.
+   * @param {string} language Código do idioma ("pt" ou "en").
+   * @returns {string} Duração por extenso no idioma pedido.
    */
-  function formatDuration(totalMonths) {
+  function formatDuration(totalMonths, language) {
     const years = Math.floor(totalMonths / 12);
-    const months = totalMonths % 12;
+    const months = Math.max(totalMonths % 12, years ? 0 : 1);
     const parts = [];
+
+    if (language === "en") {
+      if (years) parts.push(`${years} ${years === 1 ? "yr" : "yrs"}`);
+      if (months) parts.push(`${months} ${months === 1 ? "mo" : "mos"}`);
+      return parts.join(" ");
+    }
+
     if (years) parts.push(`${years} ${years === 1 ? "ano" : "anos"}`);
     if (months) parts.push(`${months} ${months === 1 ? "mês" : "meses"}`);
-    return parts.join(" e ") || "1 mês";
+    return parts.join(" e ");
   }
 
   /**
@@ -207,9 +222,18 @@
     return (now.getFullYear() - year) * 12 + (now.getMonth() + 1 - month) + 1;
   }
 
-  document.querySelectorAll("[data-since]").forEach((el) => {
-    el.textContent = formatDuration(monthsSince(el.dataset.since));
-  });
+  /**
+   * Preenche o tempo de todos os cargos atuais (`data-since`) no idioma em uso.
+   * @returns {void}
+   */
+  function renderDurations() {
+    document.querySelectorAll("[data-since]").forEach((el) => {
+      el.textContent = formatDuration(monthsSince(el.dataset.since), lang());
+    });
+  }
+
+  renderDurations();
+  onChange(renderDurations);
 
   const yearEl = document.getElementById("year");
   if (yearEl) {

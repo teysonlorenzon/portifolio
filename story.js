@@ -1,6 +1,8 @@
 (() => {
   "use strict";
 
+  const { t, onChange } = window.I18n;
+
   const story = document.querySelector(".story");
   const stage = document.getElementById("storyStage");
   if (!story || !stage) return;
@@ -229,7 +231,7 @@
    * @returns {void}
    */
   function updatePlayLabel() {
-    const label = playing ? "Pausar" : rawIndex() >= LAST - 0.01 ? "Rever" : "Autoplay";
+    const label = t(playing ? "play.pause" : rawIndex() >= LAST - 0.01 ? "play.replay" : "play.play");
     if (playLabel.textContent !== label) playLabel.textContent = label;
   }
 
@@ -241,7 +243,7 @@
   function setPlaying(value) {
     playing = value;
     playBtn.setAttribute("aria-pressed", String(value));
-    playBtn.setAttribute("aria-label", value ? "Pausar apresentação automática" : "Reproduzir apresentação automática");
+    playBtn.setAttribute("aria-label", t(value ? "play.ariaPause" : "play.ariaPlay"));
     updatePlayLabel();
   }
 
@@ -361,6 +363,11 @@
     const layoutObserver = new ResizeObserver(requestRefresh);
     [story, stage, stack, intro, introBar].forEach((el) => layoutObserver.observe(el));
   }
+  onChange(() => {
+    setPlaying(playing);
+    requestRefresh();
+  });
+
   refresh();
   setPlaying(false);
 

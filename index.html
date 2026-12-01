@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Teyson Lorenzon — AI Applied Engineer | Senior Full Stack Developer</title>
-  <meta name="description" content="Portfólio de Teyson Lorenzon, AI Applied Engineer e Desenvolvedor Full Stack Sênior. Java, TypeScript, Spring Boot, Quarkus, Node.js, NestJS, React, Next.js e React Native." />
+  <meta name="description" data-i18n-attr="content:meta.description" content="Portfólio de Teyson Lorenzon, AI Applied Engineer e Desenvolvedor Full Stack Sênior. Java, TypeScript, Spring Boot, Quarkus, Node.js, NestJS, React, Next.js e React Native." />
   <meta name="theme-color" content="#0a0f0c" />
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,11 +14,11 @@
   <link rel="stylesheet" href="story.css" />
 </head>
 <body>
-  <a class="skip-link" href="#sobre">Pular para o conteúdo</a>
+  <a class="skip-link" href="#sobre" data-i18n="a11y.skipContent">Pular para o conteúdo</a>
 
   <header class="site-header" id="topo">
     <div class="container header-inner">
-      <a class="logo" href="#topo" aria-label="Página inicial de Teyson Lorenzon">
+      <a class="logo" href="#topo" aria-label="Página inicial de Teyson Lorenzon" data-i18n-attr="aria-label:a11y.home">
         <span class="logo-mark" aria-hidden="true">TL</span>
         <span class="logo-text">Teyson<span class="accent">.</span>dev</span>
       </a>
@@ -29,15 +29,19 @@
         <span class="nav-toggle-bar"></span>
       </button>
 
-      <nav class="nav" id="primaryNav" aria-label="Navegação principal">
+      <nav class="nav" id="primaryNav" aria-label="Navegação principal" data-i18n-attr="aria-label:a11y.mainNav">
         <ul class="nav-list">
-          <li><a href="#sobre" class="nav-link">Sobre</a></li>
-          <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
-          <li><a href="#experiencia" class="nav-link">Experiência</a></li>
-          <li><a href="#formacao" class="nav-link">Formação</a></li>
-          <li><a href="#contato" class="nav-link">Contato</a></li>
+          <li><a href="#sobre" class="nav-link" data-i18n="nav.about">Sobre</a></li>
+          <li><a href="#habilidades" class="nav-link" data-i18n="nav.skills">Habilidades</a></li>
+          <li><a href="#experiencia" class="nav-link" data-i18n="nav.experience">Experiência</a></li>
+          <li><a href="#formacao" class="nav-link" data-i18n="nav.education">Formação</a></li>
+          <li><a href="#contato" class="nav-link" data-i18n="nav.contact">Contato</a></li>
         </ul>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button type="button" class="lang-option" data-lang="pt" lang="pt-BR" aria-pressed="true">PT</button>
+        <button type="button" class="lang-option" data-lang="en" lang="en" aria-pressed="false">EN</button>
+      </div>
     </div>
   </header>
 
@@ -55,17 +59,17 @@
           <svg class="doodle doodle-wave" style="--x: 18%; --y: 72%; --depth: 1.4" viewBox="0 0 120 40" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 30C30 30 20 6 50 8s30 26 66 4"/></svg>
         </div>
 
-        <p class="story-pill" data-pill>Da ideia ao deploy</p>
+        <p class="story-pill" data-pill data-i18n="story.pill">Da ideia ao deploy</p>
 
         <div class="story-intro" data-scene="0" data-motion="intro">
-          <p class="story-eyebrow">Olá, eu sou</p>
+          <p class="story-eyebrow" data-i18n="story.eyebrow">Olá, eu sou</p>
           <h1 id="hero-title" class="story-name">Teyson Lorenzon</h1>
           <p class="story-role">AI Applied Engineer <span class="dot-sep">|</span> <span class="accent">Senior Full Stack Developer</span></p>
         </div>
 
         <p class="story-word" data-scene="1" aria-hidden="true">Interface</p>
         <p class="story-word" data-scene="2" aria-hidden="true">Backend</p>
-        <p class="story-word" data-scene="3" aria-hidden="true">IA aplicada</p>
+        <p class="story-word" data-scene="3" aria-hidden="true" data-i18n="story.word.ai">IA aplicada</p>
         <p class="story-word" data-scene="4" aria-hidden="true">Deploy</p>
 
         <div class="story-accent accent-tags" data-scene="1" data-motion="accent" aria-hidden="true">
@@ -100,21 +104,21 @@
             <div class="layer" style="--i: 0">
               <div class="face face-blank" data-face="0"></div>
               <div class="face face-html" data-face="1">
-                <span class="face-label">&lt;html&gt; estrutura</span>
+                <span class="face-label" data-i18n="face.html">&lt;html&gt; estrutura</span>
                 <div class="wire wire-head"></div>
                 <div class="wire wire-hero"></div>
                 <div class="wire-row"><div class="wire"></div><div class="wire"></div><div class="wire"></div></div>
               </div>
               <div class="face face-db" data-face="2">
-                <span class="face-label">Banco de dados</span>
+                <span class="face-label" data-i18n="face.db">Banco de dados</span>
                 <div class="db-row"><i class="db"></i><i class="db"></i><i class="db"></i></div>
               </div>
               <div class="face face-data" data-face="3">
-                <span class="face-label">Dados</span>
+                <span class="face-label" data-i18n="face.data">Dados</span>
                 <div class="dot-grid"></div>
               </div>
               <div class="face face-cloud" data-face="4">
-                <span class="face-label">Azure · nuvem</span>
+                <span class="face-label" data-i18n="face.cloud">Azure · nuvem</span>
                 <svg viewBox="0 0 120 70" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path d="M30 62h62a20 20 0 0 0 2-40 28 28 0 0 0-53-6A23 23 0 0 0 30 62z"/></svg>
               </div>
             </div>
@@ -122,11 +126,11 @@
             <div class="layer" style="--i: 1">
               <div class="face face-blank" data-face="0"></div>
               <div class="face face-css" data-face="1">
-                <span class="face-label">{ css } estilo</span>
+                <span class="face-label" data-i18n="face.css">{ css } estilo</span>
                 <div class="swatches"><i></i><i></i><i></i><i></i></div>
               </div>
               <div class="face face-java" data-face="2">
-                <span class="face-label">Microsserviços Java</span>
+                <span class="face-label" data-i18n="face.java">Microsserviços Java</span>
                 <div class="chips"><span>Spring Boot</span><span>Quarkus</span><span>Java 17</span></div>
               </div>
               <div class="face face-rag" data-face="3">
@@ -142,15 +146,15 @@
             <div class="layer" style="--i: 2">
               <div class="face face-blank" data-face="0"></div>
               <div class="face face-components" data-face="1">
-                <span class="face-label">&lt;Componentes /&gt;</span>
+                <span class="face-label" data-i18n="face.components">&lt;Componentes /&gt;</span>
                 <div class="comp comp-a"></div><div class="comp comp-b"></div><div class="comp comp-c"></div>
               </div>
               <div class="face face-api" data-face="2">
                 <span class="face-label">API REST · Node.js</span>
                 <ul class="endpoints">
-                  <li><b>GET</b> /seguros <em>200</em></li>
-                  <li><b>POST</b> /investimentos <em>201</em></li>
-                  <li><b>GET</b> /clientes/:id <em>200</em></li>
+                  <li data-i18n="face.api1"><b>GET</b> /seguros <em>200</em></li>
+                  <li data-i18n="face.api2"><b>POST</b> /investimentos <em>201</em></li>
+                  <li data-i18n="face.api3"><b>GET</b> /clientes/:id <em>200</em></li>
                 </ul>
               </div>
               <div class="face face-llm" data-face="3">
@@ -166,7 +170,7 @@
             <div class="layer" style="--i: 3">
               <div class="face face-editor" data-face="0">
                 <div class="editor-bar"><i></i><i></i><i></i><span>Teyson.java</span></div>
-<pre class="editor-code"><code><span class="k">public class</span> <span class="v">Teyson</span> {
+<pre class="editor-code"><code data-i18n="face.code"><span class="k">public class</span> <span class="v">Teyson</span> {
   <span class="t">String</span> role = <span class="s">"AI Applied Engineer"</span>;
   <span class="t">String</span>[] stack = {<span class="s">"React"</span>, <span class="s">"Node"</span>, <span class="s">"Java"</span>};
   <span class="t">String</span> experiencia = <span class="s">"6+ anos"</span>;
@@ -179,17 +183,17 @@
                 <div class="ui-cards"><i></i><i></i><i></i></div>
               </div>
               <div class="face face-tests" data-face="2">
-                <span class="face-label">Testes</span>
+                <span class="face-label" data-i18n="face.tests">Testes</span>
                 <ul class="checks">
-                  <li>✓ JUnit <span>unitários</span></li>
-                  <li>✓ Jest <span>integração</span></li>
+                  <li data-i18n="face.check1">✓ JUnit <span>unitários</span></li>
+                  <li data-i18n="face.check2">✓ Jest <span>integração</span></li>
                   <li>✓ Playwright <span>E2E</span></li>
                 </ul>
               </div>
               <div class="face face-chat" data-face="3">
-                <span class="face-label">Agente · MCP</span>
-                <p class="bubble bubble-user">Resuma meus investimentos</p>
-                <p class="bubble bubble-ai">Claro! Consultei 3 fontes e…</p>
+                <span class="face-label" data-i18n="face.agent">Agente · MCP</span>
+                <p class="bubble bubble-user" data-i18n="face.chatUser">Resuma meus investimentos</p>
+                <p class="bubble bubble-ai" data-i18n="face.chatAi">Claro! Consultei 3 fontes e…</p>
               </div>
               <div class="face face-pipeline" data-face="4">
                 <span class="face-label">CI/CD · Jenkins</span>
@@ -201,55 +205,55 @@
         </div>
 
         <div class="story-intro-bar" data-scene="0" data-motion="bar">
-          <p class="intro-lede">
+          <p class="intro-lede" data-i18n="intro.lede">
             Desenvolvedor full stack sênior com <strong>6+ anos</strong> criando produtos web, mobile e de IA
             para <strong>Banco do Brasil, Natura e Cresol</strong>.
           </p>
           <ul class="intro-facts">
-            <li><strong>React · React Native</strong><span>Web e mobile</span></li>
-            <li><strong>Java · Node.js</strong><span>APIs e microsserviços</span></li>
-            <li><strong>LLMs · RAG · MCP</strong><span>IA aplicada</span></li>
+            <li><strong>React · React Native</strong><span data-i18n="intro.fact1">Web e mobile</span></li>
+            <li><strong>Java · Node.js</strong><span data-i18n="intro.fact2">APIs e microsserviços</span></li>
+            <li><strong>LLMs · RAG · MCP</strong><span data-i18n="intro.fact3">IA aplicada</span></li>
           </ul>
         </div>
 
         <div class="story-copy" data-scene="1">
           <h2 class="story-kicker"><span>01</span> Frontend</h2>
-          <p>Tudo começa na tela. Crio interfaces web e mobile com componentes reutilizáveis, acessíveis e rápidas, do App do Banco do Brasil ao e-commerce da Natura.</p>
+          <p data-i18n="scene1.text">Tudo começa na tela. Crio interfaces web e mobile com componentes reutilizáveis, acessíveis e rápidas, do App do Banco do Brasil ao e-commerce da Natura.</p>
         </div>
         <ul class="story-list" data-scene="1">
-          <li><strong>React.js &amp; Next.js</strong><span>SPAs e portais web</span></li>
-          <li><strong>React Native</strong><span>Apps iOS e Android</span></li>
-          <li><strong>Angular</strong><span>Sistemas corporativos</span></li>
+          <li><strong>React.js &amp; Next.js</strong><span data-i18n="scene1.item1">SPAs e portais web</span></li>
+          <li><strong>React Native</strong><span data-i18n="scene1.item2">Apps iOS e Android</span></li>
+          <li><strong>Angular</strong><span data-i18n="scene1.item3">Sistemas corporativos</span></li>
         </ul>
 
         <div class="story-copy" data-scene="2">
           <h2 class="story-kicker"><span>02</span> Backend</h2>
-          <p>Por trás de cada tela, serviços que aguentam o volume. Microsserviços Java e Node.js para sistemas de seguros e investimentos, com testes unitários, de integração e E2E.</p>
+          <p data-i18n="scene2.text">Por trás de cada tela, serviços que aguentam o volume. Microsserviços Java e Node.js para sistemas de seguros e investimentos, com testes unitários, de integração e E2E.</p>
         </div>
         <ul class="story-list" data-scene="2">
-          <li><strong>Node.js &amp; NestJS</strong><span>APIs em TypeScript</span></li>
-          <li><strong>Spring Boot &amp; Quarkus</strong><span>Microsserviços Java</span></li>
-          <li><strong>JUnit, Jest &amp; Playwright</strong><span>Unitários, integração e E2E</span></li>
+          <li><strong>Node.js &amp; NestJS</strong><span data-i18n="scene2.item1">APIs em TypeScript</span></li>
+          <li><strong>Spring Boot &amp; Quarkus</strong><span data-i18n="scene2.item2">Microsserviços Java</span></li>
+          <li><strong>JUnit, Jest &amp; Playwright</strong><span data-i18n="scene2.item3">Unitários, integração e E2E</span></li>
         </ul>
 
         <div class="story-copy" data-scene="3">
-          <h2 class="story-kicker"><span>03</span> Inteligência artificial</h2>
-          <p>Engenharia de software com IA de verdade. Integro LLMs a produtos: chatbots, RAG sobre os dados do negócio e agentes conectados a ferramentas via MCP.</p>
+          <h2 class="story-kicker" data-i18n="scene3.kicker"><span>03</span> Inteligência artificial</h2>
+          <p data-i18n="scene3.text">Engenharia de software com IA de verdade. Integro LLMs a produtos: chatbots, RAG sobre os dados do negócio e agentes conectados a ferramentas via MCP.</p>
         </div>
         <ul class="story-list" data-scene="3">
-          <li><strong>LLMs &amp; RAG</strong><span>Respostas com contexto</span></li>
-          <li><strong>MCP &amp; LangChain.js</strong><span>Agentes com ferramentas</span></li>
-          <li><strong>Spec-Driven Development</strong><span>IA no ciclo de engenharia</span></li>
+          <li><strong>LLMs &amp; RAG</strong><span data-i18n="scene3.item1">Respostas com contexto</span></li>
+          <li><strong>MCP &amp; LangChain.js</strong><span data-i18n="scene3.item2">Agentes com ferramentas</span></li>
+          <li><strong>Spec-Driven Development</strong><span data-i18n="scene3.item3">IA no ciclo de engenharia</span></li>
         </ul>
 
         <div class="story-copy" data-scene="4">
           <h2 class="story-kicker"><span>04</span> DevOps</h2>
-          <p>Do commit à produção. Pipelines de CI/CD, containers e nuvem para entregar com frequência e segurança.</p>
+          <p data-i18n="scene4.text">Do commit à produção. Pipelines de CI/CD, containers e nuvem para entregar com frequência e segurança.</p>
         </div>
         <ul class="story-list" data-scene="4">
-          <li><strong>Docker &amp; Kubernetes</strong><span>Containers e orquestração</span></li>
-          <li><strong>Jenkins &amp; GitLab</strong><span>Pipelines de CI/CD</span></li>
-          <li><strong>Azure</strong><span>Infraestrutura em nuvem</span></li>
+          <li><strong>Docker &amp; Kubernetes</strong><span data-i18n="scene4.item1">Containers e orquestração</span></li>
+          <li><strong>Jenkins &amp; GitLab</strong><span data-i18n="scene4.item2">Pipelines de CI/CD</span></li>
+          <li><strong>Azure</strong><span data-i18n="scene4.item3">Infraestrutura em nuvem</span></li>
         </ul>
 
         <div class="story-controls">
@@ -258,47 +262,47 @@
             <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/></svg>
             <span class="story-play-label">Autoplay</span>
           </button>
-          <ol class="story-chapters" aria-label="Capítulos da apresentação">
-            <li><button type="button" data-chapter="0"><span class="chapter-name">Início</span><i><b></b></i></button></li>
+          <ol class="story-chapters" aria-label="Capítulos da apresentação" data-i18n-attr="aria-label:story.chapters">
+            <li><button type="button" data-chapter="0"><span class="chapter-name" data-i18n="chapter.start">Início</span><i><b></b></i></button></li>
             <li><button type="button" data-chapter="1"><span class="chapter-name">Frontend</span><i><b></b></i></button></li>
             <li><button type="button" data-chapter="2"><span class="chapter-name">Backend</span><i><b></b></i></button></li>
-            <li><button type="button" data-chapter="3"><span class="chapter-name">IA</span><i><b></b></i></button></li>
+            <li><button type="button" data-chapter="3"><span class="chapter-name" data-i18n="chapter.ai">IA</span><i><b></b></i></button></li>
             <li><button type="button" data-chapter="4"><span class="chapter-name">DevOps</span><i><b></b></i></button></li>
           </ol>
         </div>
 
-        <a href="#sobre" class="story-skip">Pular apresentação</a>
+        <a href="#sobre" class="story-skip" data-i18n="story.skip">Pular apresentação</a>
       </div>
     </section>
 
     <section id="sobre" class="section" aria-labelledby="sobre-title">
       <div class="container">
-        <p class="section-kicker reveal">Sobre mim</p>
-        <h2 id="sobre-title" class="section-title reveal">Quem sou eu</h2>
+        <p class="section-kicker reveal" data-i18n="about.kicker">Sobre mim</p>
+        <h2 id="sobre-title" class="section-title reveal" data-i18n="about.title">Quem sou eu</h2>
 
         <div class="about-content reveal">
-          <p>
+          <p data-i18n="about.p1">
             Desenvolvedor de Software Full Stack Sênior, formado em Ciência da Computação, com mais de
             6 anos de experiência e foco em Java e JavaScript/TypeScript, atuando em todo o ciclo de vida
             de produtos digitais — do design de arquitetura à entrega em produção.
           </p>
-          <p>
+          <p data-i18n="about.p2">
             No back-end, trabalho com Spring Boot, Quarkus, Node.js e NestJS. No front-end e no mobile,
             com React, Next.js e React Native. Em qualidade, uso testes automatizados unitários e de
             integração com JUnit e Jest, e testes end-to-end (E2E) com Playwright.
           </p>
-          <p>
+          <p data-i18n="about.p3">
             Tenho conhecimento em múltiplas linguagens de programação, como Python, Java, JavaScript e
             PHP, o que me permite transitar entre diferentes stacks e contextos técnicos com facilidade.
           </p>
-          <p>
+          <p data-i18n="about.p4">
             Atualmente cursando pós-graduação em Engenharia de IA Aplicada, venho aprofundando meus conhecimentos técnicos e teóricos na área, aplicando
             LLMs e ferramentas de IA generativa no desenvolvimento de software para acelerar entregas,
             automatizar processos e criar produtos mais inteligentes. Tenho experiência integrando APIs
             de IA, construindo pipelines de dados e desenvolvendo funcionalidades que unem engenharia
             tradicional a capacidades de IA aplicada.
           </p>
-          <p>
+          <p data-i18n="about.p5">
             Na Cresol, tenho responsabilidade técnica sobre arquitetura, qualidade e evolução de sistemas
             de seguros e investimentos: tomo decisões técnicas, defino padrões de desenvolvimento, faço
             code reviews e mentoro o time. Gosto de resolver problemas complexos com soluções simples e
@@ -310,12 +314,12 @@
 
     <section id="habilidades" class="section section-alt" aria-labelledby="habilidades-title">
       <div class="container">
-        <p class="section-kicker reveal">Stack técnica</p>
-        <h2 id="habilidades-title" class="section-title reveal">Habilidades</h2>
+        <p class="section-kicker reveal" data-i18n="skills.kicker">Stack técnica</p>
+        <h2 id="habilidades-title" class="section-title reveal" data-i18n="skills.title">Habilidades</h2>
 
         <div class="skills-grid">
           <div class="skill-card reveal">
-            <h3 class="skill-category">Linguagens</h3>
+            <h3 class="skill-category" data-i18n="skills.languages">Linguagens</h3>
             <ul class="tag-list">
               <li class="tag">TypeScript</li>
               <li class="tag">JavaScript</li>
@@ -347,37 +351,37 @@
           </div>
 
           <div class="skill-card reveal">
-            <h3 class="skill-category">Testes</h3>
+            <h3 class="skill-category" data-i18n="skills.testing">Testes</h3>
             <ul class="tag-list">
               <li class="tag">JUnit</li>
               <li class="tag">Jest</li>
               <li class="tag">Playwright (E2E)</li>
-              <li class="tag">Testes de integração</li>
+              <li class="tag" data-i18n="tag.integrationTests">Testes de integração</li>
             </ul>
           </div>
 
           <div class="skill-card reveal">
-            <h3 class="skill-category">IA / Dados</h3>
+            <h3 class="skill-category" data-i18n="skills.aiData">IA / Dados</h3>
             <ul class="tag-list">
               <li class="tag">LLMs</li>
-              <li class="tag">APIs de IA generativa</li>
-              <li class="tag">Pipelines de dados</li>
+              <li class="tag" data-i18n="tag.genAiApis">APIs de IA generativa</li>
+              <li class="tag" data-i18n="tag.dataPipelines">Pipelines de dados</li>
               <li class="tag">MCP</li>
               <li class="tag">RAG</li>
               <li class="tag">Spec-Driven Development</li>
               <li class="tag">LangChain.js</li>
               <li class="tag">OpenRouter</li>
-              <li class="tag">Chatbots com IA</li>
+              <li class="tag" data-i18n="tag.aiChatbots">Chatbots com IA</li>
             </ul>
           </div>
 
           <div class="skill-card reveal">
-            <h3 class="skill-category">Liderança técnica</h3>
+            <h3 class="skill-category" data-i18n="skills.leadership">Liderança técnica</h3>
             <ul class="tag-list">
-              <li class="tag">Arquitetura de software</li>
-              <li class="tag">Decisões técnicas</li>
+              <li class="tag" data-i18n="tag.architecture">Arquitetura de software</li>
+              <li class="tag" data-i18n="tag.techDecisions">Decisões técnicas</li>
               <li class="tag">Code review</li>
-              <li class="tag">Mentoria</li>
+              <li class="tag" data-i18n="tag.mentoring">Mentoria</li>
               <li class="tag">Scrum</li>
               <li class="tag">Kanban</li>
               <li class="tag">OKRs</li>
@@ -385,7 +389,7 @@
           </div>
 
           <div class="skill-card reveal">
-            <h3 class="skill-category">Ferramentas</h3>
+            <h3 class="skill-category" data-i18n="skills.tools">Ferramentas</h3>
             <ul class="tag-list">
               <li class="tag">Git</li>
               <li class="tag">GitLab</li>
@@ -403,8 +407,8 @@
 
     <section id="experiencia" class="section" aria-labelledby="experiencia-title">
       <div class="container">
-        <p class="section-kicker reveal">Trajetória</p>
-        <h2 id="experiencia-title" class="section-title reveal">Experiência profissional</h2>
+        <p class="section-kicker reveal" data-i18n="exp.kicker">Trajetória</p>
+        <h2 id="experiencia-title" class="section-title reveal" data-i18n="exp.title">Experiência profissional</h2>
 
         <ol class="timeline">
           <li class="timeline-item reveal">
@@ -412,42 +416,42 @@
             <div class="timeline-card">
               <div class="timeline-head">
                 <h3 class="timeline-role">Cresol Cooperativa</h3>
-                <span class="timeline-period">Jun 2023 – Atual · <span data-since="2023-06">3 anos e 6 meses</span></span>
+                <span class="timeline-period">Jun 2023 – <span data-i18n="common.present">Atual</span> · <span data-since="2023-06">3 anos e 6 meses</span></span>
               </div>
-              <p class="timeline-company">Florianópolis, SC · 2 cargos</p>
+              <p class="timeline-company" data-i18n="exp.cresol.location">Florianópolis, SC · 2 cargos</p>
 
               <ol class="timeline-positions">
                 <li class="timeline-position">
                   <div class="timeline-head">
-                    <h4 class="timeline-position-title">Desenvolvedor Full Stack Sênior</h4>
-                    <span class="timeline-period">Jul 2024 – Atual · <span data-since="2024-07">2 anos e 5 meses</span></span>
+                    <h4 class="timeline-position-title" data-i18n="exp.cresol.senior.title">Desenvolvedor Full Stack Sênior</h4>
+                    <span class="timeline-period">Jul 2024 – <span data-i18n="common.present">Atual</span> · <span data-since="2024-07">2 anos e 5 meses</span></span>
                   </div>
-                  <p class="timeline-desc">
+                  <p class="timeline-desc" data-i18n="exp.cresol.senior.desc">
                     Atuação full stack em sistemas de seguros e investimentos da cooperativa, com
                     responsabilidade técnica sobre arquitetura, qualidade e evolução das aplicações.
                   </p>
                   <ul class="timeline-bullets">
-                    <li>Tomada de decisões técnicas e definição de soluções e padrões de desenvolvimento</li>
-                    <li>Mentoria e repasse de conhecimento para o time, incluindo code reviews</li>
-                    <li>Garantia de qualidade com testes automatizados (JUnit e Jest)</li>
-                    <li>Integração de IA ao fluxo de desenvolvimento para acelerar entregas</li>
-                    <li>Alinhamento com produto e negócio em times ágeis (Scrum, Kanban, OKRs)</li>
+                    <li data-i18n="exp.cresol.senior.b1">Tomada de decisões técnicas e definição de soluções e padrões de desenvolvimento</li>
+                    <li data-i18n="exp.cresol.senior.b2">Mentoria e repasse de conhecimento para o time, incluindo code reviews</li>
+                    <li data-i18n="exp.cresol.senior.b3">Garantia de qualidade com testes automatizados (JUnit e Jest)</li>
+                    <li data-i18n="exp.cresol.senior.b4">Integração de IA ao fluxo de desenvolvimento para acelerar entregas</li>
+                    <li data-i18n="exp.cresol.senior.b5">Alinhamento com produto e negócio em times ágeis (Scrum, Kanban, OKRs)</li>
                   </ul>
                 </li>
 
                 <li class="timeline-position">
                   <div class="timeline-head">
-                    <h4 class="timeline-position-title">Desenvolvedor Full Stack Pleno</h4>
-                    <span class="timeline-period">Jun 2023 – Jul 2024 · 1 ano e 2 meses</span>
+                    <h4 class="timeline-position-title" data-i18n="exp.cresol.mid.title">Desenvolvedor Full Stack Pleno</h4>
+                    <span class="timeline-period" data-i18n="exp.cresol.mid.period">Jun 2023 – Jul 2024 · 1 ano e 2 meses</span>
                   </div>
-                  <p class="timeline-desc">
+                  <p class="timeline-desc" data-i18n="exp.cresol.mid.desc">
                     Atuação full stack em sistemas de investimentos da cooperativa, com front-end em JSP,
                     React e Next.js e back-end em Java com Quarkus.
                   </p>
                   <ul class="timeline-bullets">
-                    <li>Desenvolvimento de novas funcionalidades, melhorias e correção de bugs</li>
-                    <li>Testes automatizados com JUnit e Jest</li>
-                    <li>Trabalho em times ágeis com Scrum, Kanban e OKRs</li>
+                    <li data-i18n="exp.cresol.mid.b1">Desenvolvimento de novas funcionalidades, melhorias e correção de bugs</li>
+                    <li data-i18n="exp.cresol.mid.b2">Testes automatizados com JUnit e Jest</li>
+                    <li data-i18n="exp.cresol.mid.b3">Trabalho em times ágeis com Scrum, Kanban e OKRs</li>
                   </ul>
                 </li>
               </ol>
@@ -479,11 +483,11 @@
             <div class="timeline-marker" aria-hidden="true"></div>
             <div class="timeline-card">
               <div class="timeline-head">
-                <h3 class="timeline-role">Desenvolvedor de Software (Tech Lead Mobile)</h3>
-                <span class="timeline-period">Ago 2021 – Mai 2023 · 1 ano e 10 meses</span>
+                <h3 class="timeline-role" data-i18n="exp.capgemini.title">Desenvolvedor de Software (Tech Lead Mobile)</h3>
+                <span class="timeline-period" data-i18n="exp.capgemini.period">Ago 2021 – Mai 2023 · 1 ano e 10 meses</span>
               </div>
               <p class="timeline-company">Capgemini · Salvador, Bahia</p>
-              <p class="timeline-desc">
+              <p class="timeline-desc" data-i18n="exp.capgemini.desc">
                 Atuação com React Native, Angular, Spring Boot e Quarkus no projeto do Banco do Brasil
                 (App BB). Atuou também como Tech Lead mobile nos processos da Capgemini, desenvolvendo
                 telas e funcionalidades com a equipe de investimentos do BB, além de correção de bugs e
@@ -517,11 +521,11 @@
             <div class="timeline-marker" aria-hidden="true"></div>
             <div class="timeline-card">
               <div class="timeline-head">
-                <h3 class="timeline-role">Desenvolvedor de Software</h3>
-                <span class="timeline-period">Ago 2019 – Jul 2021 · 2 anos</span>
+                <h3 class="timeline-role" data-i18n="exp.compasso.title">Desenvolvedor de Software</h3>
+                <span class="timeline-period" data-i18n="exp.compasso.period">Ago 2019 – Jul 2021 · 2 anos</span>
               </div>
               <p class="timeline-company">Compasso UOL · Erechim, Rio Grande do Sul</p>
-              <p class="timeline-desc">
+              <p class="timeline-desc" data-i18n="exp.compasso.desc">
                 Desenvolvedor Front-End com foco principal no cliente Natura, utilizando React.js.
                 Atuou também no time de sustentação e em squads de inovação.
               </p>
@@ -554,11 +558,11 @@
             <div class="timeline-marker" aria-hidden="true"></div>
             <div class="timeline-card">
               <div class="timeline-head">
-                <h3 class="timeline-role">Analista de Redes</h3>
-                <span class="timeline-period">Dez 2015 – Jun 2019 · 3 anos e 7 meses</span>
+                <h3 class="timeline-role" data-i18n="exp.tolrs.title">Analista de Redes</h3>
+                <span class="timeline-period" data-i18n="exp.tolrs.period">Dez 2015 – Jun 2019 · 3 anos e 7 meses</span>
               </div>
               <p class="timeline-company">TolRS · Campinas do Sul, Rio Grande do Sul</p>
-              <p class="timeline-desc">
+              <p class="timeline-desc" data-i18n="exp.tolrs.desc">
                 Implantação e administração de equipamentos Mikrotik e Ubiquiti (roteadores e Wi-Fi).
                 Melhoria e implementação de rede e segurança da informação. Instalação e manutenção de
                 internet residencial e empresarial. Implantação e administração de servidores Windows e
@@ -572,22 +576,22 @@
 
     <section id="formacao" class="section section-alt" aria-labelledby="formacao-title">
       <div class="container">
-        <p class="section-kicker reveal">Estudos</p>
-        <h2 id="formacao-title" class="section-title reveal">Formação acadêmica</h2>
+        <p class="section-kicker reveal" data-i18n="edu.kicker">Estudos</p>
+        <h2 id="formacao-title" class="section-title reveal" data-i18n="edu.title">Formação acadêmica</h2>
 
         <div class="education-grid">
           <div class="education-card reveal">
-            <h3 class="education-degree">Bacharelado em Ciência da Computação</h3>
+            <h3 class="education-degree" data-i18n="edu.bachelor">Bacharelado em Ciência da Computação</h3>
             <p class="education-school">Universidade Regional Integrada do Alto Uruguai e das Missões</p>
-            <p class="education-period">2016 – Dezembro de 2021</p>
+            <p class="education-period" data-i18n="edu.bachelor.period">2016 – Dezembro de 2021</p>
           </div>
 
           <div class="education-card reveal">
             <h3 class="education-degree">
-              Pós-graduação em Engenharia de IA Aplicada
-              <span class="badge-progress">Em andamento</span>
+              <span data-i18n="edu.postgrad">Pós-graduação em Engenharia de IA Aplicada</span>
+              <span class="badge-progress" data-i18n="edu.inProgress">Em andamento</span>
             </h3>
-            <p class="education-school">UNIPDS · em parceria com Anhanguera</p>
+            <p class="education-school" data-i18n="edu.postgrad.school">UNIPDS · em parceria com Anhanguera</p>
           </div>
         </div>
       </div>
@@ -595,9 +599,9 @@
 
     <section id="contato" class="section contact-section" aria-labelledby="contato-title">
       <div class="container">
-        <p class="section-kicker reveal">Vamos conversar</p>
-        <h2 id="contato-title" class="section-title reveal">Contato</h2>
-        <p class="contact-lede reveal">
+        <p class="section-kicker reveal" data-i18n="contact.kicker">Vamos conversar</p>
+        <h2 id="contato-title" class="section-title reveal" data-i18n="contact.title">Contato</h2>
+        <p class="contact-lede reveal" data-i18n="contact.lede">
           Estou aberto a novas oportunidades, colaborações e conversas sobre engenharia de software e IA.
         </p>
 
@@ -623,15 +627,15 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>&copy; <span id="year"></span> Teyson Lorenzon. Todos os direitos reservados.</p>
+      <p>&copy; <span id="year"></span> Teyson Lorenzon. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
       <div class="footer-social">
-        <a href="mailto:teyson_lorenzon@hotmail.com" aria-label="Enviar e-mail para Teyson Lorenzon" class="social-link">
+        <a href="mailto:teyson_lorenzon@hotmail.com" aria-label="Enviar e-mail para Teyson Lorenzon" data-i18n-attr="aria-label:a11y.sendEmail" class="social-link">
           <svg class="icon icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <rect x="3" y="5" width="18" height="14" rx="2"/>
             <path d="m3 7 9 6 9-6"/>
           </svg>
         </a>
-        <a href="https://www.linkedin.com/in/teyson-lorenzon-597658123/" target="_blank" rel="noopener noreferrer" aria-label="Perfil de Teyson Lorenzon no LinkedIn" class="social-link">
+        <a href="https://www.linkedin.com/in/teyson-lorenzon-597658123/" target="_blank" rel="noopener noreferrer" aria-label="Perfil de Teyson Lorenzon no LinkedIn" data-i18n-attr="aria-label:a11y.linkedin" class="social-link">
           <svg class="icon icon-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56z"/>
           </svg>
@@ -642,6 +646,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
   <script src="story.js"></script>
 </body>
