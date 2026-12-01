@@ -2,13 +2,13 @@
   "use strict";
 
   /** Idiomas suportados pelo site. */
-  const LANGS = ["pt", "en"];
+  const LANGS = ["pt", "en", "es"];
 
   /** Chave usada para lembrar o idioma escolhido no navegador do visitante. */
   const STORAGE_KEY = "lang";
 
   /** Valor do atributo `lang` do documento para cada idioma. */
-  const HTML_LANG = { pt: "pt-BR", en: "en" };
+  const HTML_LANG = { pt: "pt-BR", en: "en", es: "es" };
 
   /**
    * Textos em inglês, indexados pelas chaves `data-i18n` e `data-i18n-attr` do HTML.
@@ -133,6 +133,133 @@
   };
 
   /**
+   * Textos em espanhol, com as mesmas chaves de {@link EN}.
+   * @type {Record<string, string>}
+   */
+  const ES = {
+    "meta.description": "Portafolio de Teyson Lorenzon, AI Applied Engineer y Desarrollador Full Stack Senior. Java, TypeScript, Spring Boot, Quarkus, Node.js, NestJS, React, Next.js y React Native.",
+    "a11y.skipContent": "Saltar al contenido",
+    "a11y.home": "Página de inicio de Teyson Lorenzon",
+    "a11y.mainNav": "Navegación principal",
+    "nav.about": "Sobre mí",
+    "nav.skills": "Habilidades",
+    "nav.experience": "Experiencia",
+    "nav.education": "Formación",
+    "nav.contact": "Contacto",
+    "story.pill": "De la idea al deploy",
+    "story.eyebrow": "Hola, soy",
+    "story.word.ai": "IA aplicada",
+    "face.html": "&lt;html&gt; estructura",
+    "face.db": "Base de datos",
+    "face.data": "Datos",
+    "face.cloud": "Azure · nube",
+    "face.css": "{ css } estilo",
+    "face.java": "Microservicios Java",
+    "face.components": "&lt;Componentes /&gt;",
+    "face.api1": "<b>GET</b> /seguros <em>200</em>",
+    "face.api2": "<b>POST</b> /inversiones <em>201</em>",
+    "face.api3": "<b>GET</b> /clientes/:id <em>200</em>",
+    "face.tests": "Pruebas",
+    "face.check1": "✓ JUnit <span>unitarias</span>",
+    "face.check2": "✓ Jest <span>integración</span>",
+    "face.agent": "Agente · MCP",
+    "face.chatUser": "Resume mis inversiones",
+    "face.chatAi": "¡Claro! Consulté 3 fuentes y…",
+    "face.code": "<span class=\"k\">public class</span> <span class=\"v\">Teyson</span> {\n  <span class=\"t\">String</span> role = <span class=\"s\">\"AI Applied Engineer\"</span>;\n  <span class=\"t\">String</span>[] stack = {<span class=\"s\">\"React\"</span>, <span class=\"s\">\"Node\"</span>, <span class=\"s\">\"Java\"</span>};\n  <span class=\"t\">String</span> experiencia = <span class=\"s\">\"6+ años\"</span>;\n  <span class=\"t\">String</span> foco = <span class=\"s\">\"IA aplicada\"</span>;\n}<span class=\"caret\"></span>",
+    "intro.lede": "Desarrollador full stack senior con <strong>6+ años</strong> creando productos web, móviles y de IA\n            para <strong>Banco do Brasil, Natura y Cresol</strong>.",
+    "intro.fact1": "Web y móvil",
+    "intro.fact2": "APIs y microservicios",
+    "intro.fact3": "IA aplicada",
+    "scene1.text": "Todo empieza en la pantalla. Creo interfaces web y móviles con componentes reutilizables, accesibles y rápidos, desde la app de Banco do Brasil hasta el e-commerce de Natura.",
+    "scene1.item1": "SPAs y portales web",
+    "scene1.item2": "Apps iOS y Android",
+    "scene1.item3": "Sistemas corporativos",
+    "scene2.text": "Detrás de cada pantalla, servicios que aguantan el volumen. Microservicios Java y Node.js para sistemas de seguros e inversiones, con pruebas unitarias, de integración y E2E.",
+    "scene2.item1": "APIs en TypeScript",
+    "scene2.item2": "Microservicios Java",
+    "scene2.item3": "Unitarias, integración y E2E",
+    "scene3.kicker": "<span>03</span> Inteligencia artificial",
+    "scene3.text": "Ingeniería de software con IA de verdad. Integro LLMs en productos: chatbots, RAG sobre los datos del negocio y agentes conectados a herramientas mediante MCP.",
+    "scene3.item1": "Respuestas con contexto",
+    "scene3.item2": "Agentes con herramientas",
+    "scene3.item3": "IA en el ciclo de ingeniería",
+    "scene4.text": "Del commit a producción. Pipelines de CI/CD, contenedores y nube para entregar con frecuencia y seguridad.",
+    "scene4.item1": "Contenedores y orquestación",
+    "scene4.item2": "Pipelines de CI/CD",
+    "scene4.item3": "Infraestructura en la nube",
+    "story.chapters": "Capítulos de la presentación",
+    "chapter.start": "Inicio",
+    "chapter.ai": "IA",
+    "story.skip": "Saltar presentación",
+    "about.kicker": "Sobre mí",
+    "about.title": "Quién soy",
+    "about.p1": "Desarrollador de Software Full Stack Senior, graduado en Ciencias de la Computación, con más de\n            6 años de experiencia y foco en Java y JavaScript/TypeScript, trabajando en todo el ciclo de vida\n            de productos digitales — desde el diseño de arquitectura hasta la entrega en producción.",
+    "about.p2": "En el back-end trabajo con Spring Boot, Quarkus, Node.js y NestJS. En el front-end y en mobile,\n            con React, Next.js y React Native. En calidad, uso pruebas automatizadas unitarias y de\n            integración con JUnit y Jest, y pruebas end-to-end (E2E) con Playwright.",
+    "about.p3": "Conozco varios lenguajes de programación, como Python, Java, JavaScript y\n            PHP, lo que me permite moverme entre distintos stacks y contextos técnicos con facilidad.",
+    "about.p4": "Actualmente curso un posgrado en Ingeniería de IA Aplicada, profundizando mis conocimientos técnicos y teóricos en el área,\n            aplicando LLMs y herramientas de IA generativa al desarrollo de software para acelerar entregas,\n            automatizar procesos y crear productos más inteligentes. Tengo experiencia integrando APIs\n            de IA, construyendo pipelines de datos y desarrollando funcionalidades que unen la ingeniería\n            tradicional con capacidades de IA aplicada.",
+    "about.p5": "En Cresol soy responsable técnico de la arquitectura, la calidad y la evolución de sistemas\n            de seguros e inversiones: tomo decisiones técnicas, defino estándares de desarrollo, hago\n            code reviews y soy mentor del equipo. Me gusta resolver problemas complejos con soluciones simples y\n            escalables.",
+    "skills.kicker": "Stack técnico",
+    "skills.title": "Habilidades",
+    "skills.languages": "Lenguajes",
+    "skills.testing": "Pruebas",
+    "skills.aiData": "IA / Datos",
+    "skills.leadership": "Liderazgo técnico",
+    "skills.tools": "Herramientas",
+    "tag.integrationTests": "Pruebas de integración",
+    "tag.genAiApis": "APIs de IA generativa",
+    "tag.dataPipelines": "Pipelines de datos",
+    "tag.aiChatbots": "Chatbots con IA",
+    "tag.architecture": "Arquitectura de software",
+    "tag.techDecisions": "Decisiones técnicas",
+    "tag.mentoring": "Mentoría",
+    "exp.kicker": "Trayectoria",
+    "exp.title": "Experiencia profesional",
+    "common.present": "Actualidad",
+    "exp.cresol.location": "Florianópolis, SC · 2 cargos",
+    "exp.cresol.senior.title": "Desarrollador Full Stack Senior",
+    "exp.cresol.senior.desc": "Trabajo full stack en los sistemas de seguros e inversiones de la cooperativa, con\n                    responsabilidad técnica sobre la arquitectura, la calidad y la evolución de las aplicaciones.",
+    "exp.cresol.senior.b1": "Toma de decisiones técnicas y definición de soluciones y estándares de desarrollo",
+    "exp.cresol.senior.b2": "Mentoría y transferencia de conocimiento al equipo, incluidos code reviews",
+    "exp.cresol.senior.b3": "Garantía de calidad con pruebas automatizadas (JUnit y Jest)",
+    "exp.cresol.senior.b4": "Integración de IA al flujo de desarrollo para acelerar entregas",
+    "exp.cresol.senior.b5": "Alineación con producto y negocio en equipos ágiles (Scrum, Kanban, OKRs)",
+    "exp.cresol.mid.title": "Desarrollador Full Stack Semi Senior",
+    "exp.cresol.mid.period": "jun. 2023 – jul. 2024 · 1 año 2 meses",
+    "exp.cresol.mid.desc": "Trabajo full stack en los sistemas de inversiones de la cooperativa, con front-end en JSP,\n                    React y Next.js y back-end en Java con Quarkus.",
+    "exp.cresol.mid.b1": "Desarrollo de nuevas funcionalidades, mejoras y corrección de bugs",
+    "exp.cresol.mid.b2": "Pruebas automatizadas con JUnit y Jest",
+    "exp.cresol.mid.b3": "Trabajo en equipos ágiles con Scrum, Kanban y OKRs",
+    "exp.capgemini.title": "Desarrollador de Software (Tech Lead Mobile)",
+    "exp.capgemini.period": "ago. 2021 – may. 2023 · 1 año 10 meses",
+    "exp.capgemini.desc": "Trabajo con React Native, Angular, Spring Boot y Quarkus en el proyecto de Banco do Brasil\n                (App BB). También fui Tech Lead mobile en los procesos de Capgemini, desarrollando\n                pantallas y funcionalidades con el equipo de inversiones de BB, además de corregir bugs y\n                mejorar el rendimiento. Metodologías: Scrum, OKR, Kanban.",
+    "exp.compasso.title": "Desarrollador de Software",
+    "exp.compasso.period": "ago. 2019 – jul. 2021 · 2 años",
+    "exp.compasso.desc": "Desarrollador Front-End enfocado principalmente en el cliente Natura, usando React.js.\n                También trabajé en el equipo de soporte y en squads de innovación.",
+    "exp.tolrs.title": "Analista de Redes",
+    "exp.tolrs.period": "dic. 2015 – jun. 2019 · 3 años 7 meses",
+    "exp.tolrs.desc": "Implementación y administración de equipos Mikrotik y Ubiquiti (routers y Wi-Fi).\n                Mejora e implementación de redes y seguridad de la información. Instalación y mantenimiento de\n                internet residencial y empresarial. Implementación y administración de servidores Windows y\n                Linux. Soporte y mantenimiento de computadoras.",
+    "edu.kicker": "Estudios",
+    "edu.title": "Formación académica",
+    "edu.bachelor": "Licenciatura en Ciencias de la Computación",
+    "edu.bachelor.period": "2016 – diciembre de 2021",
+    "edu.postgrad": "Posgrado en Ingeniería de IA Aplicada",
+    "edu.inProgress": "En curso",
+    "edu.postgrad.school": "UNIPDS · en alianza con Anhanguera",
+    "contact.kicker": "Hablemos",
+    "contact.title": "Contacto",
+    "contact.lede": "\n          Estoy abierto a nuevas oportunidades, colaboraciones y conversaciones sobre ingeniería de software e IA.\n        ",
+    "footer.rights": "Todos los derechos reservados.",
+    "a11y.sendEmail": "Enviar un correo a Teyson Lorenzon",
+    "a11y.linkedin": "Perfil de Teyson Lorenzon en LinkedIn"
+  };
+
+  /**
+   * Traduções do HTML por idioma. O português não aparece aqui porque vem do próprio HTML.
+   * @type {Record<string, Record<string, string>>}
+   */
+  const DICTIONARIES = { en: EN, es: ES };
+
+  /**
    * Mensagens usadas pelos scripts, que não existem no HTML.
    * @type {Record<string, Record<string, string>>}
    */
@@ -160,6 +287,18 @@
       "play.replay": "Replay",
       "play.ariaPlay": "Play the presentation automatically",
       "play.ariaPause": "Pause the automatic presentation",
+    },
+    es: {
+      "nav.open": "Abrir menú de navegación",
+      "nav.close": "Cerrar menú de navegación",
+      "email.copied": "¡Correo copiado!",
+      "email.copiedToast": "Correo copiado al portapapeles.",
+      "email.copyFailed": "No se pudo copiar. Inténtalo de nuevo.",
+      "play.play": "Autoplay",
+      "play.pause": "Pausar",
+      "play.replay": "Repetir",
+      "play.ariaPlay": "Reproducir la presentación automáticamente",
+      "play.ariaPause": "Pausar la presentación automática",
     },
   };
 
@@ -240,11 +379,12 @@
 
   /**
    * Idioma preferido do navegador, reduzido aos idiomas suportados.
-   * @returns {string} "pt" para qualquer variante de português, "en" para o resto.
+   * @returns {string} O primeiro idioma suportado da lista de preferências do navegador, ou "en".
    */
   function navigatorLang() {
     const prefs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
-    return prefs.some((code) => code.toLowerCase().startsWith("pt")) ? "pt" : "en";
+    const match = prefs.map((code) => code.toLowerCase().slice(0, 2)).find((code) => LANGS.includes(code));
+    return match || "en";
   }
 
   /**
@@ -253,13 +393,15 @@
    * @returns {void}
    */
   function apply(lang) {
+    const dict = DICTIONARIES[lang] || {};
+
     originalHtml.forEach((html, el) => {
-      el.innerHTML = lang === "en" ? EN[el.dataset.i18n] ?? html : html;
+      el.innerHTML = dict[el.dataset.i18n] ?? html;
     });
 
     originalAttrs.forEach((attrs, el) => {
       attrPairs(el).forEach(([name, key]) => {
-        el.setAttribute(name, lang === "en" ? EN[key] ?? attrs[name] : attrs[name]);
+        el.setAttribute(name, dict[key] ?? attrs[name]);
       });
     });
 
@@ -271,7 +413,7 @@
 
   /**
    * Troca o idioma da página, salva a escolha e avisa os scripts inscritos.
-   * @param {string} lang Código do idioma ("pt" ou "en").
+   * @param {string} lang Código do idioma ("pt", "en" ou "es").
    * @returns {void}
    */
   function setLang(lang) {

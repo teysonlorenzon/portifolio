@@ -4,7 +4,7 @@ Portfólio pessoal de **Teyson Lorenzon**, AI Applied Engineer e Desenvolvedor F
 
 O site abre com uma apresentação interativa: uma seção fixa na tela que muda de cena conforme a rolagem, ou sozinha, no modo autoplay. Ela mostra as principais frentes de atuação, da interface ao deploy. Em seguida vêm as seções de perfil, habilidades, experiência, formação e contato.
 
-Feito com **HTML, CSS e JavaScript puros**, sem frameworks, sem dependências e sem etapa de build. Disponível em **português e inglês**.
+Feito com **HTML, CSS e JavaScript puros**, sem frameworks, sem dependências e sem etapa de build. Disponível em **português, inglês e espanhol**.
 
 ## Apresentação
 
@@ -32,7 +32,7 @@ Em cada cena, uma pilha de camadas em 3D se abre e mostra as partes daquela fren
 ├── index.html   Página e conteúdo (apresentação e seções)
 ├── style.css    Estilos gerais do site e tokens de design
 ├── story.css    Estilos da apresentação
-├── i18n.js      Troca de idioma (PT/EN) e textos em inglês
+├── i18n.js      Troca de idioma (PT/EN/ES) e textos em inglês e espanhol
 ├── script.js    Menu, rolagem suave, animações de entrada, cópia de e-mail e tempo nos cargos
 └── story.js     Lógica da apresentação e do autoplay
 ```
@@ -56,8 +56,8 @@ Depois, abra <http://localhost:5500>.
   <span class="timeline-period">Jul 2024 – <span data-i18n="common.present">Atual</span> · <span data-since="2024-07">2 anos e 5 meses</span></span>
   ```
 
-- **Idiomas:** os textos em português ficam no próprio `index.html`. Cada texto traduzível tem um atributo `data-i18n="chave"` (ou `data-i18n-attr="atributo:chave"` para atributos), e a versão em inglês fica no objeto `EN` do `i18n.js`. Para traduzir um texto novo, adicione o atributo no HTML e a chave no `EN`.
-- **Idioma inicial:** vem do parâmetro `?lang=pt` ou `?lang=en` na URL. Sem ele, vale a última escolha do visitante e, na primeira visita, o idioma do navegador.
+- **Idiomas:** os textos em português ficam no próprio `index.html`. Cada texto traduzível tem um atributo `data-i18n="chave"` (ou `data-i18n-attr="atributo:chave"` para atributos), e as versões em inglês e espanhol ficam nos objetos `EN` e `ES` do `i18n.js`. Para traduzir um texto novo, adicione o atributo no HTML e a chave nos dois objetos.
+- **Idioma inicial:** vem do parâmetro `?lang=pt`, `?lang=en` ou `?lang=es` na URL. Sem ele, vale a última escolha do visitante e, na primeira visita, o idioma do navegador.
 - **Cores e fontes:** os tokens ficam em `:root`, no início de `style.css`.
 
 ## Contato

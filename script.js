@@ -190,9 +190,9 @@
   updateHeaderOnScroll();
 
   /**
-   * Formata uma quantidade de meses no padrão do LinkedIn: "2 anos e 5 meses" ou "2 yrs 5 mos".
+   * Formata uma quantidade de meses no padrão do LinkedIn: "2 anos e 5 meses", "2 yrs 5 mos" ou "2 años 5 meses".
    * @param {number} totalMonths Total de meses, já contando o mês inicial e o atual.
-   * @param {string} language Código do idioma ("pt" ou "en").
+   * @param {string} language Código do idioma ("pt", "en" ou "es").
    * @returns {string} Duração por extenso no idioma pedido.
    */
   function formatDuration(totalMonths, language) {
@@ -203,6 +203,12 @@
     if (language === "en") {
       if (years) parts.push(`${years} ${years === 1 ? "yr" : "yrs"}`);
       if (months) parts.push(`${months} ${months === 1 ? "mo" : "mos"}`);
+      return parts.join(" ");
+    }
+
+    if (language === "es") {
+      if (years) parts.push(`${years} ${years === 1 ? "año" : "años"}`);
+      if (months) parts.push(`${months} ${months === 1 ? "mes" : "meses"}`);
       return parts.join(" ");
     }
 
